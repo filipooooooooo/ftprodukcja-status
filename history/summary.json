@@ -4,19 +4,21 @@
     "url": "https://ftprodukcja.pl",
     "icon": "https://icons.duckduckgo.com/ip3/ftprodukcja.pl.ico",
     "slug": "ftprodukcja-pl",
-    "status": "down",
-    "uptime": "95.94%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.94%",
-    "uptimeMonth": "95.94%",
-    "uptimeYear": "95.94%",
-    "time": 835,
-    "timeDay": 769,
-    "timeWeek": 835,
-    "timeMonth": 835,
-    "timeYear": 835,
+    "status": "up",
+    "uptime": "89.89%",
+    "uptimeDay": "59.10%",
+    "uptimeWeek": "89.89%",
+    "uptimeMonth": "89.89%",
+    "uptimeYear": "89.89%",
+    "time": 820,
+    "timeDay": 733,
+    "timeWeek": 820,
+    "timeMonth": 820,
+    "timeYear": 820,
     "dailyMinutesDown": {
-      "2026-12-19": 356
+      "2026-12-19": 356,
+      "2026-12-23": 48,
+      "2026-12-22": 540
     }
   }
 ]
